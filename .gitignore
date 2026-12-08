@@ -1,0 +1,29 @@
+
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Pytest
+.pytest_cache/
+
+# Test Databases
+test_*.db
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local Application Database
+stockwise.db
+stockwise_test_fresh.db
